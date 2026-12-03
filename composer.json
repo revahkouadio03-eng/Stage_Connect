@@ -1,0 +1,10 @@
+{
+  "name": "upb/stageconnect",
+  "description": "Plateforme de recherche et de gestion des stages",
+  "require": { "php": ">=8.0" },
+  "require-dev": { "squizlabs/php_codesniffer": "^3.7" },
+  "scripts": {
+    "lint": "phpcs",
+    "lint:fix": "phpcbf"
+  }
+}
